@@ -17,10 +17,10 @@ zc_plugins/DashboardBoxes/
 Upload it so it lands at:
 
 ```
-<your store root>/zc_plugins/DashboardBoxes/v1.0.1/
+<your store root>/zc_plugins/DashboardBoxes/v1.0.2/
 ```
 
-That directory should contain `manifest.php`, `readme.html`, `changelog.txt`,
+That directory should contain `manifest.php`, `README.md`, `changelog.txt`,
 and the `Installer/`, `lib/`, `admin/` and `catalog/` sub-directories.
 
 Nothing goes anywhere else. The plugin does not drop files into your `admin/`

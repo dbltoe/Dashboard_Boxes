@@ -4,7 +4,7 @@ Opening post for the Zen Cart forum support thread (Addon Admin Tools).
 The forum takes Markdown. Not part of the release package.
 
 Once posted, the opening-post permalink (`/threads/N?page=1#post-M`) goes
-into `$dbxForumUrl` in manifest.php, where it becomes the third button in
+into `$dbxForumUrl` in manifest.php, where it becomes the Forum Thread button in
 the Plugin Manager panel, and into the Library listing. Set it before the
 first release: on Zen Cart 2.0 and 2.1 the panel text is captured on a
 store's first Plugin Manager scan and never refreshed.
@@ -13,13 +13,13 @@ Posted by John 2026-09-21 in Addon Admin Tools: https://www.zen-cart.com/threads
 
 ---
 
-**Dashboard Boxes v1.0.1** - the Zen Cart 3.0.0 admin dashboard for Zen Cart 2.0 through 2.3, as an encapsulated plugin
+**Dashboard Boxes v1.0.2** - the Zen Cart 3.0.0 admin dashboard for Zen Cart 2.0 through 2.3, as an encapsulated plugin
 
 **Plugins Library:** (link once listed)
 **GitHub:** https://github.com/dbltoe/Dashboard_Boxes
 **Zen Cart:** 2.0.0, 2.0.1, 2.1.0, 2.2.0 through 2.2.3 and the 2.3 branch. Installs on 3.0.0 and stands aside, because that release's own dashboard is this design.
 **PHP:** 8.0 through 8.5
-**License:** GPL-2.0
+**License:** GPL-3.0
 
 **What it does**
 
@@ -39,7 +39,7 @@ Order-status colors set under Localization > Orders Status (Zen Cart 2.2.1 and l
 
 **Where it comes from**
 
-The design is ZenExpert's Modern Dynamic Dashboard, which the Zen Cart team merged into core for 3.0.0. Full credit to ZenExpert for it; portions of the panel code carry their copyright. ZenExpert also offers the same dashboard for 2.x stores as a set of replacement admin files, and if that suits your store it is a fine choice. This plugin takes a different route to the same screen, and that route is what it adds:
+The design is the Modern Dynamic Dashboard, which the Zen Cart team merged into core for 3.0.0. The same dashboard is also offered for 2.x stores as a set of replacement admin files, and if that suits your store it is a fine choice. This plugin takes a different route to the same screen, and that route is what it adds:
 
 - **Nothing in `admin/` is replaced.** The panels come in through the notifier the stock dashboard already fires. A Zen Cart upgrade cannot overwrite it, and Plugin Manager's Uninstall puts everything back.
 - **Each admin's layout is kept in the plugin's own table**, so no column is added to a core table.
@@ -51,11 +51,11 @@ The design is ZenExpert's Modern Dynamic Dashboard, which the Zen Cart team merg
 
 **Installing**
 
-1. Upload `zc_plugins/DashboardBoxes/` so it lands at `<store root>/zc_plugins/DashboardBoxes/v1.0.1/`.
+1. Upload `zc_plugins/DashboardBoxes/` so it lands at `<store root>/zc_plugins/DashboardBoxes/v1.0.2/`.
 2. Admin -> Modules -> Plugin Manager -> Dashboard Boxes -> Install.
 3. Open the admin home page.
 
-The full documentation (readme.html) is inside the plugin and linked from the Plugin Manager panel: the panels, arranging them, order-status colors, admin profiles, customizing, upgrading, uninstalling, troubleshooting and compatibility.
+The full documentation (README.md) is inside the plugin and opened from the ReadMe button in the Plugin Manager panel: the panels, arranging them, order-status colors, admin profiles, customizing, upgrading, uninstalling, troubleshooting and compatibility.
 
 **Already running the replacement-file version?**
 
@@ -71,4 +71,4 @@ A controller page for widths, per-profile defaults and locked layouts, and furth
 
 **Reporting a problem**
 
-Please include: your Zen Cart and PHP versions, whether the store is behind a CDN or a caching proxy, and what the admin home page shows. If the panels are there but sit in three equal columns and will not drag, the plugin's stylesheet or script did not load; check that `zc_plugins/DashboardBoxes/v1.0.1/admin/includes/css/index.css` opens in a browser. If the dashboard looks like the previous version after an upgrade, hard-refresh: browsers keep the plugin's stylesheet for an hour. Anything else: look in `logs/` for a `myDEBUG-adm-` file from the moment of the problem and attach it.
+Please include: your Zen Cart and PHP versions, whether the store is behind a CDN or a caching proxy, and what the admin home page shows. If the panels are there but sit in three equal columns and will not drag, the plugin's stylesheet or script did not load; check that `zc_plugins/DashboardBoxes/v1.0.2/admin/includes/css/index.css` opens in a browser. If the dashboard looks like the previous version after an upgrade, hard-refresh: browsers keep the plugin's stylesheet for an hour. Anything else: look in `logs/` for a `myDEBUG-adm-` file from the moment of the problem and attach it.

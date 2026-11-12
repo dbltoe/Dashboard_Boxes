@@ -3,11 +3,11 @@
 Listed at https://www.zen-cart.com/plugins/dashboard-boxes, category
 **Admin Tools**, Plugin ID **2461**. The Library renumbered the listing on
 6 October 2026: its earlier ID, 2263, also belonged to another plugin
-(BitPay), so the version check answered with that plugin. v1.0.1 carries
-2461 in the manifest. The text below is what the submission form takes
+(BitPay), so the version check answered with that plugin. v1.0.1 and later
+carry 2461 in the manifest. The text below is what the submission form takes
 (Markdown). Not part of the release package.
 
-The listing's version string must match the manifest exactly, `v1.0.1`,
+The listing's version string must match the manifest exactly, `v1.0.2`,
 `v` included, or nobody is notified of updates. The install root the
 Library derives from the zip must be unique across plugin records.
 
@@ -54,9 +54,6 @@ Orders sees no order panels.
 **For other plugins:** two notifiers let another plugin add a panel of its
 own or replace the layout about to be rendered.
 
-**Credit.** The design is ZenExpert's Modern Dynamic Dashboard, merged into
-Zen Cart core for 3.0.0; portions of the panel code carry their copyright.
-
 **Runs on Zen Cart 2.0.0, 2.0.1, 2.1.0, 2.2.0 through 2.2.3 and the 2.3
 branch, PHP 8.0 through 8.5, from a single codebase**, verified on each
 release branch. On Zen Cart 3.0.0 it installs and stands aside, because that
@@ -73,7 +70,7 @@ Yes
 
 ## Version string
 
-v1.0.1
+v1.0.2
 
 ## Links
 
