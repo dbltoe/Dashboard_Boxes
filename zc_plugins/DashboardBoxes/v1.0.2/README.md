@@ -1,6 +1,6 @@
 # Dashboard Boxes
 
-Version 1.0.2 · Zen Cart 2.0 through 3.0.0 · PHP 8.0 through 8.5 · GPL v3 · by My Zen Cart Host (dbltoe)
+Version 1.0.2 · Zen Cart 2.0 through 3.0.0 · PHP 8.0 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 The Zen Cart 3.0.0 admin dashboard for Zen Cart 2.0 through 2.3: today's numbers, charts, recent orders with status badges, and panels you drag into place. No core file is changed. On Zen Cart 3.0.0, where this dashboard is part of core, the plugin installs and stands aside.
 
@@ -134,7 +134,7 @@ Another plugin can add a panel of its own through `NOTIFY_DASHBOARD_BOXES_REGIST
 
 Upload the new version directory beside the old one, so both the old directory and `zc_plugins/DashboardBoxes/v1.0.2/` are present, open Plugin Manager and click **Upgrade**. Saved layouts are kept. Delete the old version directory once Plugin Manager shows the new one.
 
-**Version 1.0.2** moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the dashboard, and saved layouts are untouched.
+**Version 1.0.2** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the dashboard, and saved layouts are untouched.
 
 ## Uninstalling
 
@@ -165,11 +165,11 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/Dashboard_B
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 1.0.2 moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 1.0.2 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 
-Dashboard Boxes is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Dashboard Boxes is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
 
 Chart.js is bundled under the MIT License; its notice ships beside the library, in `admin/includes/javascript/vendor/LICENSE-chart.js.md`.
 

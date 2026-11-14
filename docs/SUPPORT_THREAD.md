@@ -19,7 +19,7 @@ Posted by John 2026-09-21 in Addon Admin Tools: https://www.zen-cart.com/threads
 **GitHub:** https://github.com/dbltoe/Dashboard_Boxes
 **Zen Cart:** 2.0.0, 2.0.1, 2.1.0, 2.2.0 through 2.2.3 and the 2.3 branch. Installs on 3.0.0 and stands aside, because that release's own dashboard is this design.
 **PHP:** 8.0 through 8.5
-**License:** GPL-3.0
+**License:** GPL-2.0
 
 **What it does**
 
