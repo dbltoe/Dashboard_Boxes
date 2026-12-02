@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
-## [1.0.2] — 2026-11-11
+## [1.0.2] — 2026-12-02
 
 ### Changed
 
@@ -13,6 +13,8 @@ All notable changes to this project are recorded here. This project follows
   under `zc_plugins/`. The same README.md is at the root of the download.
 - The Plugin Manager buttons read ReadMe | Forum Thread | GitHub.
 - Nothing changes on the dashboard; saved layouts are untouched.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 ### Upgrading
 
