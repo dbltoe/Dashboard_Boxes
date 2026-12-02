@@ -1,6 +1,6 @@
 # Dashboard Boxes
 
-Version 1.0.2 · Zen Cart 2.0 through 3.0.0 · PHP 8.0 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.0.2 · Zen Cart 2.0 through 3.0.0 · PHP 8.0 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 The Zen Cart 3.0.0 admin dashboard for Zen Cart 2.0 through 2.3: today's numbers, charts, recent orders with status badges, and panels you drag into place. No core file is changed. On Zen Cart 3.0.0, where this dashboard is part of core, the plugin installs and stands aside.
 

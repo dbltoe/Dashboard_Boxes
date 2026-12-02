@@ -78,7 +78,7 @@ return [
         . 'where this dashboard is part of core, the plugin installs and stands aside.'
         . $dbxLinks,
     // Shown as the Author in Plugin Manager (varchar(64)).
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Zen Cart Plugins Library's ID for this plugin
     // (https://www.zen-cart.com/plugins/dashboard-boxes), assigned on
     // 6 October 2026; the listing's earlier ID 2263 also belonged to another
