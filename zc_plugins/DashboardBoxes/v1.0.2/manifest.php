@@ -85,7 +85,7 @@ return [
     // plugin. Plugin Manager sends it to the Library's version check, so it is
     // what makes "a new version is available" report this plugin. An integer.
     'pluginId' => 2461,
-    'zcVersions' => ['v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $dbxGithubUrl,
     'pluginGroups' => [],
