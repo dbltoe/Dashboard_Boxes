@@ -7,7 +7,7 @@ Listed at https://www.zen-cart.com/plugins/dashboard-boxes, category
 carry 2461 in the manifest. The text below is what the submission form takes
 (Markdown). Not part of the release package.
 
-The listing's version string must match the manifest exactly, `v1.0.2`,
+The listing's version string must match the manifest exactly, `v1.0.3`,
 `v` included, or nobody is notified of updates. The install root the
 Library derives from the zip must be unique across plugin records.
 
@@ -70,7 +70,7 @@ Yes
 
 ## Version string
 
-v1.0.2
+v1.0.3
 
 ## Links
 

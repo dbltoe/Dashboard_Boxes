@@ -1,5 +1,12 @@
 Dashboard Boxes -- changelog
 
+v1.0.3
+  Released 2026-12-20.
+  - Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+  - No other changes.
+  Upgrading: upload the v1.0.3 folder beside the old one, then click Upgrade
+  in Plugin Manager.
+
 v1.0.2
   Released 2026-12-02.
   - readme.html is replaced by README.md. The ReadMe button in Plugin Manager

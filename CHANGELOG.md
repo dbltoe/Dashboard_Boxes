@@ -3,6 +3,18 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] — 2026-12-20
+
+### Changed
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- No other changes.
+
+### Upgrading
+
+Upload the `v1.0.3` folder beside the old one, then click **Upgrade** in
+Plugin Manager. Saved layouts are kept.
+
 ## [1.0.2] — 2026-12-02
 
 ### Changed
@@ -66,6 +78,7 @@ is written, and uninstalling restores the stock dashboard.
 - One codebase for Zen Cart v2.0.0 through v2.3 and PHP 8.0 through 8.5,
   verified against each release branch. Installs and stands aside on v3.0.0.
 
+[1.0.3]: https://github.com/dbltoe/Dashboard_Boxes/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Dashboard_Boxes/releases/tag/v1.0.2
 [1.0.1]: https://github.com/dbltoe/Dashboard_Boxes/releases/tag/v1.0.1
 [1.0.0]: https://github.com/dbltoe/Dashboard_Boxes/releases/tag/v1.0.0

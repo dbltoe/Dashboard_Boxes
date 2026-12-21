@@ -1,6 +1,6 @@
 # Dashboard Boxes
 
-Version 1.0.2 · Zen Cart 2.0 through 3.0.0 · PHP 8.0 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.3 · Zen Cart 2.0 through 3.0.0 · PHP 8.0 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 The Zen Cart 3.0.0 admin dashboard for Zen Cart 2.0 through 2.3: today's numbers, charts, recent orders with status badges, and panels you drag into place. No core file is changed. On Zen Cart 3.0.0, where this dashboard is part of core, the plugin installs and stands aside.
 
@@ -31,7 +31,7 @@ This plugin is the same dashboard done as a plugin: it hooks the notifier the st
 
 ## Installing
 
-1. Upload `zc_plugins/DashboardBoxes/` so it lands at `<store root>/zc_plugins/DashboardBoxes/v1.0.2/`.
+1. Upload `zc_plugins/DashboardBoxes/` so it lands at `<store root>/zc_plugins/DashboardBoxes/v1.0.3/`.
 2. In the admin, open **Modules > Plugin Manager**, select **Dashboard Boxes** and click **Install**.
 3. Open the admin home page.
 
@@ -132,7 +132,7 @@ Another plugin can add a panel of its own through `NOTIFY_DASHBOARD_BOXES_REGIST
 
 ## Upgrading the plugin
 
-Upload the new version directory beside the old one, so both the old directory and `zc_plugins/DashboardBoxes/v1.0.2/` are present, open Plugin Manager and click **Upgrade**. Saved layouts are kept. Delete the old version directory once Plugin Manager shows the new one.
+Upload the new version directory beside the old one, so both the old directory and `zc_plugins/DashboardBoxes/v1.0.3/` are present, open Plugin Manager and click **Upgrade**. Saved layouts are kept. Delete the old version directory once Plugin Manager shows the new one.
 
 **Version 1.0.2** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the dashboard, and saved layouts are untouched.
 
@@ -144,7 +144,7 @@ Plugin Manager > **Dashboard Boxes** > **Uninstall**. The layout table is droppe
 
 - **The dashboard looks stock.** Plugin Manager must show the plugin as installed and enabled, not merely present. If the home page is Zen Cart's setup wizard, finish it (see Installing). On Zen Cart 3.0.0 the dashboard you see is core's own, by design.
 - **After an upgrade the dashboard looks like the old version.** Zen Cart's shipped `zc_plugins/.htaccess` tells browsers to keep stylesheets and scripts for an hour, so a browser can hold the previous version's files for that long. A hard refresh (Ctrl+F5, or Cmd+Shift+R on a Mac) fetches the new ones.
-- **The panels are there but in three equal columns and will not drag.** The browser did not load the plugin's stylesheet or script. Check that `zc_plugins/DashboardBoxes/v1.0.2/admin/includes/css/index.css` is reachable in a browser; the shipped `zc_plugins/.htaccess` allows `.css` and `.js`, but a stricter server rule can block them.
+- **The panels are there but in three equal columns and will not drag.** The browser did not load the plugin's stylesheet or script. Check that `zc_plugins/DashboardBoxes/v1.0.3/admin/includes/css/index.css` is reachable in a browser; the shipped `zc_plugins/.htaccess` allows `.css` and `.js`, but a stricter server rule can block them.
 - **"The layout could not be saved."** The AJAX call was refused. The usual cause is a session that has timed out; reload the page. If it persists, look in `logs/` for a `myDEBUG-adm-` file from the moment of the drop.
 - **The charts are empty.** Sales needs orders in the last 30 days; Traffic needs rows in the store's counter history, which builds up one per day once the counter runs.
 - **Today's numbers look wrong at the start of the day.** "Today" is measured on your server's PHP clock, set by *Configuration > My Store > Time Zone* on 2.x. If the database server runs in a different time zone the orders list may still say "yesterday" for a while; the dashboard follows PHP.

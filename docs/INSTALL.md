@@ -17,7 +17,7 @@ zc_plugins/DashboardBoxes/
 Upload it so it lands at:
 
 ```
-<your store root>/zc_plugins/DashboardBoxes/v1.0.2/
+<your store root>/zc_plugins/DashboardBoxes/v1.0.3/
 ```
 
 That directory should contain `manifest.php`, `README.md`, `changelog.txt`,

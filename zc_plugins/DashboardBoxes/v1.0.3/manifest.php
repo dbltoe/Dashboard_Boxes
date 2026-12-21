@@ -67,7 +67,7 @@ $dbxLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.2',
+    'pluginVersion' => 'v1.0.3',
     'pluginName' => 'Dashboard Boxes',
     'pluginDescription' =>
         'A modern admin home for Zen Cart 2.0 through 2.3: a strip of today\'s numbers, '
@@ -85,7 +85,7 @@ return [
     // plugin. Plugin Manager sends it to the Library's version check, so it is
     // what makes "a new version is available" report this plugin. An integer.
     'pluginId' => 2461,
-    'zcVersions' => ['v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $dbxGithubUrl,
     'pluginGroups' => [],
